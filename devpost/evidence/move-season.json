@@ -1,0 +1,426 @@
+{
+  "clearDragArgs": {
+    "action": "Drag",
+    "name": "PV Module",
+    "worldPosition": {
+      "x": 113,
+      "y": -195,
+      "z": -860
+    },
+    "durationMs": 1400
+  },
+  "clearDrag": {
+    "action": "Drag",
+    "commandId": "agent-cmd-36-1798649233126",
+    "handState": {
+      "left": {
+        "status": "free"
+      },
+      "right": {
+        "status": "free"
+      }
+    },
+    "response": {
+      "commandId": "agent-cmd-36-1798649233126",
+      "handState": {
+        "left": {
+          "status": "free"
+        },
+        "right": {
+          "status": "free"
+        }
+      },
+      "resolvedUniqueId": "5564391772781363400:-8592783241846233447",
+      "type": "CommandSuccess"
+    },
+    "success": true
+  },
+  "clearDragLogExtract": {
+    "mode": "tail",
+    "status": "success",
+    "firstActivityAtMs": null,
+    "errors": [
+      "W 21:39:15.683 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×4)",
+      "W 21:39:15.719 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×4)",
+      "W 21:39:41.697 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:67] Warning on 'getFilteredPinchDownEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:39:41.700 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:75] Warning on 'getFilteredPinchUpEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:40:08.709 Failed to load compile data for file: LoomLineMain",
+      "W 21:40:38.965 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'CursorVisual' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×8)",
+      "W 21:40:40.125 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'North Mark' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×2)"
+    ],
+    "prints": [
+      "I 21:39:15.601 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:39:46.442 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.531 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.566 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:40:35.699 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:35.737 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:14.883 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:16.598 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":96.91813278198242,\"z\":39.6840934753418,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":1,\"beam\":0.7329984008588908,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}"
+    ]
+  },
+  "clearDrag-view": {
+    "height": 1000,
+    "maxDimension": 1000,
+    "message": "Screenshot saved to D:/LoomLine-SPECS/devpost/evidence/clearDrag-view.jpg. Read the file to view the image. Downscaled from 1466x1590 to 922x1000; if you need more detail, pass maxDimension: 1590 for full resolution.",
+    "originalHeight": 1590,
+    "originalWidth": 1466,
+    "panelTitle": "Preview 1",
+    "path": "D:/LoomLine-SPECS/devpost/evidence/clearDrag-view.jpg",
+    "pluginId": "Snap.Plugin.Gui.PreviewPanel",
+    "resized": true,
+    "width": 922
+  },
+  "clearWindowArgs": {
+    "action": "Drag",
+    "name": "PV Module",
+    "worldPosition": {
+      "x": 44.897979736328125,
+      "y": -161.6758575439453,
+      "z": -650.2479858398438
+    },
+    "durationMs": 1000
+  },
+  "clearWindow": {
+    "action": "Drag",
+    "commandId": "agent-cmd-40-1798649252337",
+    "handState": {
+      "left": {
+        "status": "free"
+      },
+      "right": {
+        "status": "free"
+      }
+    },
+    "response": {
+      "commandId": "agent-cmd-40-1798649252337",
+      "handState": {
+        "left": {
+          "status": "free"
+        },
+        "right": {
+          "status": "free"
+        }
+      },
+      "resolvedUniqueId": "5564391772781363400:-8592783241846233447",
+      "type": "CommandSuccess"
+    },
+    "success": true
+  },
+  "clearWindowLogExtract": {
+    "mode": "tail",
+    "status": "success",
+    "firstActivityAtMs": null,
+    "errors": [
+      "W 21:39:41.697 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:67] Warning on 'getFilteredPinchDownEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:39:41.700 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:75] Warning on 'getFilteredPinchUpEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:39:46.499 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:39:46.542 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:40:08.709 Failed to load compile data for file: LoomLineMain",
+      "W 21:40:38.965 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'CursorVisual' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×8)",
+      "W 21:40:40.125 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'North Mark' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×2)"
+    ],
+    "prints": [
+      "I 21:39:46.442 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.531 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.566 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:40:35.699 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:35.737 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:14.883 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:16.598 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":96.91813278198242,\"z\":39.6840934753418,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":1,\"beam\":0.7329984008588908,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:33.713 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:35.261 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":142.3618288040161,\"z\":144.78960609436035,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":2,\"beam\":0.7054975554536612,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}"
+    ]
+  },
+  "clearWindow-view": {
+    "height": 950,
+    "maxDimension": 950,
+    "message": "Screenshot saved to D:/LoomLine-SPECS/devpost/evidence/clearWindow-view.jpg. Read the file to view the image. Downscaled from 1466x1590 to 875x950; if you need more detail, pass maxDimension: 1590 for full resolution.",
+    "originalHeight": 1590,
+    "originalWidth": 1466,
+    "panelTitle": "Preview 1",
+    "path": "D:/LoomLine-SPECS/devpost/evidence/clearWindow-view.jpg",
+    "pluginId": "Snap.Plugin.Gui.PreviewPanel",
+    "resized": true,
+    "width": 875
+  },
+  "placementArgs": {
+    "action": "Drag",
+    "name": "PV Module",
+    "worldPosition": {
+      "x": -13.406906127929688,
+      "y": -112.67585754394531,
+      "z": -547.87548828125
+    },
+    "durationMs": 1150
+  },
+  "placement": {
+    "action": "Drag",
+    "commandId": "agent-cmd-44-1798649267700",
+    "handState": {
+      "left": {
+        "status": "free"
+      },
+      "right": {
+        "status": "free"
+      }
+    },
+    "response": {
+      "commandId": "agent-cmd-44-1798649267700",
+      "handState": {
+        "left": {
+          "status": "free"
+        },
+        "right": {
+          "status": "free"
+        }
+      },
+      "resolvedUniqueId": "5564391772781363400:-8592783241846233447",
+      "type": "CommandSuccess"
+    },
+    "success": true
+  },
+  "placementLogExtract": {
+    "mode": "tail",
+    "status": "success",
+    "firstActivityAtMs": null,
+    "errors": [
+      "W 21:39:41.697 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:67] Warning on 'getFilteredPinchDownEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:39:41.700 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:75] Warning on 'getFilteredPinchUpEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:39:46.499 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:39:46.542 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:40:08.709 Failed to load compile data for file: LoomLineMain",
+      "W 21:40:38.965 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'CursorVisual' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×8)",
+      "W 21:40:40.125 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'North Mark' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×2)"
+    ],
+    "prints": [
+      "I 21:39:46.442 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.531 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.566 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:40:35.699 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:35.737 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:14.883 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:16.598 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":96.91813278198242,\"z\":39.6840934753418,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":1,\"beam\":0.7329984008588908,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:33.713 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:35.261 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":142.3618288040161,\"z\":144.78960609436035,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":2,\"beam\":0.7054975554536612,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:49.010 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:50.405 [Preview 1] [Assets/Scripts/LoomLineMain.ts:189] LoomLine | Clear play 1 active=false",
+      "I 21:47:50.478 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}"
+    ]
+  },
+  "placement-view": {
+    "height": 950,
+    "maxDimension": 950,
+    "message": "Screenshot saved to D:/LoomLine-SPECS/devpost/evidence/placement-view.jpg. Read the file to view the image. Downscaled from 1466x1590 to 875x950; if you need more detail, pass maxDimension: 1590 for full resolution.",
+    "originalHeight": 1590,
+    "originalWidth": 1466,
+    "panelTitle": "Preview 1",
+    "path": "D:/LoomLine-SPECS/devpost/evidence/placement-view.jpg",
+    "pluginId": "Snap.Plugin.Gui.PreviewPanel",
+    "resized": true,
+    "width": 875
+  },
+  "juneNoonArgs": {
+    "action": "Pinch",
+    "name": "June"
+  },
+  "juneNoon": {
+    "action": "Pinch",
+    "commandId": "agent-cmd-46-1798649279139",
+    "handState": {
+      "left": {
+        "status": "free"
+      },
+      "right": {
+        "status": "free"
+      }
+    },
+    "response": {
+      "commandId": "agent-cmd-46-1798649279139",
+      "handState": {
+        "left": {
+          "status": "free"
+        },
+        "right": {
+          "status": "free"
+        }
+      },
+      "resolvedUniqueId": "-8067346248786424725:-8693032037796742708",
+      "type": "CommandSuccess"
+    },
+    "success": true
+  },
+  "juneNoonLogExtract": {
+    "mode": "tail",
+    "status": "success",
+    "firstActivityAtMs": null,
+    "errors": [
+      "W 21:39:46.499 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:39:46.542 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×3)",
+      "W 21:40:08.709 Failed to load compile data for file: LoomLineMain",
+      "W 21:40:18.558 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:67] Warning on 'getFilteredPinchDownEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:18.559 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:75] Warning on 'getFilteredPinchUpEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:38.965 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'CursorVisual' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×8)",
+      "W 21:40:40.125 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'North Mark' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×2)"
+    ],
+    "prints": [
+      "I 21:39:46.442 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.531 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.566 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:40:35.699 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:35.737 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:14.883 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:16.598 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":96.91813278198242,\"z\":39.6840934753418,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":1,\"beam\":0.7329984008588908,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:33.713 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:35.261 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":142.3618288040161,\"z\":144.78960609436035,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":2,\"beam\":0.7054975554536612,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:49.010 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:50.405 [Preview 1] [Assets/Scripts/LoomLineMain.ts:189] LoomLine | Clear play 1 active=false",
+      "I 21:47:50.478 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:48:01.502 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | June {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":6,\"hour\":12,\"north\":0,\"day\":true,\"alt\":83.2520460745161,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.9733710729249044,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Summer\",\"setup\":false}"
+    ]
+  },
+  "juneNoon-view": {
+    "height": 800,
+    "maxDimension": 800,
+    "message": "Screenshot saved to D:/LoomLine-SPECS/devpost/evidence/juneNoon-view.jpg. Read the file to view the image. Downscaled from 1466x1590 to 737x800; if you need more detail, pass maxDimension: 1590 for full resolution.",
+    "originalHeight": 1590,
+    "originalWidth": 1466,
+    "panelTitle": "Preview 1",
+    "path": "D:/LoomLine-SPECS/devpost/evidence/juneNoon-view.jpg",
+    "pluginId": "Snap.Plugin.Gui.PreviewPanel",
+    "resized": true,
+    "width": 737
+  },
+  "winterNoonArgs": {
+    "action": "Pinch",
+    "name": "December"
+  },
+  "winterNoon": {
+    "action": "Pinch",
+    "commandId": "agent-cmd-48-1798649286685",
+    "handState": {
+      "left": {
+        "status": "free"
+      },
+      "right": {
+        "status": "free"
+      }
+    },
+    "response": {
+      "commandId": "agent-cmd-48-1798649286685",
+      "handState": {
+        "left": {
+          "status": "free"
+        },
+        "right": {
+          "status": "free"
+        }
+      },
+      "resolvedUniqueId": "4839667362938439958:-6353039485228325207",
+      "type": "CommandSuccess"
+    },
+    "success": true
+  },
+  "winterNoonLogExtract": {
+    "mode": "tail",
+    "status": "success",
+    "firstActivityAtMs": null,
+    "errors": [
+      "W 21:40:08.709 Failed to load compile data for file: LoomLineMain",
+      "W 21:40:18.558 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:67] Warning on 'getFilteredPinchDownEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:18.559 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:75] Warning on 'getFilteredPinchUpEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:23.630 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:23.712 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:38.965 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'CursorVisual' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×8)",
+      "W 21:40:40.125 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'North Mark' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×2)"
+    ],
+    "prints": [
+      "I 21:40:23.531 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.566 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:40:35.699 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:35.737 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:14.883 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:16.598 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":96.91813278198242,\"z\":39.6840934753418,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":1,\"beam\":0.7329984008588908,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:33.713 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:35.261 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":142.3618288040161,\"z\":144.78960609436035,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":2,\"beam\":0.7054975554536612,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:49.010 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:50.405 [Preview 1] [Assets/Scripts/LoomLineMain.ts:189] LoomLine | Clear play 1 active=false",
+      "I 21:47:50.478 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:48:01.502 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | June {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":6,\"hour\":12,\"north\":0,\"day\":true,\"alt\":83.2520460745161,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.9733710729249044,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Summer\",\"setup\":false}",
+      "I 21:48:08.289 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | December {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}"
+    ]
+  },
+  "winterNoon-view": {
+    "height": 800,
+    "maxDimension": 800,
+    "message": "Screenshot saved to D:/LoomLine-SPECS/devpost/evidence/winterNoon-view.jpg. Read the file to view the image. Downscaled from 1466x1590 to 737x800; if you need more detail, pass maxDimension: 1590 for full resolution.",
+    "originalHeight": 1590,
+    "originalWidth": 1466,
+    "panelTitle": "Preview 1",
+    "path": "D:/LoomLine-SPECS/devpost/evidence/winterNoon-view.jpg",
+    "pluginId": "Snap.Plugin.Gui.PreviewPanel",
+    "resized": true,
+    "width": 737
+  },
+  "hoursArgs": {
+    "action": "Batch",
+    "actions": [
+      {
+        "action": "Pinch",
+        "name": "09h"
+      },
+      {
+        "action": "Pinch",
+        "name": "15h"
+      },
+      {
+        "action": "Pinch",
+        "name": "12h"
+      }
+    ]
+  },
+  "hours": {
+    "action": "Batch",
+    "handState": {
+      "left": {
+        "status": "free"
+      },
+      "right": {
+        "status": "free"
+      }
+    },
+    "stepCount": 3,
+    "success": true
+  },
+  "hoursLogExtract": {
+    "mode": "tail",
+    "status": "success",
+    "firstActivityAtMs": null,
+    "errors": [
+      "W 21:40:18.558 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:67] Warning on 'getFilteredPinchDownEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:18.559 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:75] Warning on 'getFilteredPinchUpEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:23.630 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:23.712 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:38.965 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'CursorVisual' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×8)",
+      "W 21:40:40.125 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'North Mark' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×2)"
+    ],
+    "prints": [
+      "I 21:40:23.531 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.566 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:40:35.699 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:35.737 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:14.883 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:16.598 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":96.91813278198242,\"z\":39.6840934753418,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":1,\"beam\":0.7329984008588908,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:33.713 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:35.261 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":142.3618288040161,\"z\":144.78960609436035,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":2,\"beam\":0.7054975554536612,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:47:49.010 [Preview 1] [Assets/Scripts/LoomLineMain.ts:95] LoomLine | grab PV Module",
+      "I 21:47:50.405 [Preview 1] [Assets/Scripts/LoomLineMain.ts:189] LoomLine | Clear play 1 active=false",
+      "I 21:47:50.478 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | release {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:48:01.502 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | June {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":6,\"hour\":12,\"north\":0,\"day\":true,\"alt\":83.2520460745161,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.9733710729249044,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Summer\",\"setup\":false}",
+      "I 21:48:08.289 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | December {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:48:13.556 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | 09h {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":9,\"north\":0,\"day\":true,\"alt\":21.153631205067057,\"shadow\":315.91369158465784,\"groups\":[0,0,0],\"beam\":0.5682231175992164,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:48:16.236 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | 15h {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":15,\"north\":0,\"day\":true,\"alt\":21.15173230704614,\"shadow\":44.084542128387966,\"groups\":[0,0,0],\"beam\":0.5682038520542461,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:48:18.900 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | 12h {\"pose\":{\"x\":56.64951705932617,\"z\":155.69672060012817,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[0,0,0],\"beam\":0.8327290789436347,\"obstructedBy\":\"\",\"clear\":true,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":0,\"beam\":0.7502166994059891,\"clear\":true},\"chimes\":1,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}"
+    ]
+  }
+}

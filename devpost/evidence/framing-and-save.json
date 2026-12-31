@@ -1,0 +1,540 @@
+{
+  "newLayout": {
+    "modify": {
+      "@sceneObject:LoomLine": {
+        "transform.position": [
+          80,
+          -170,
+          -750
+        ],
+        "transform.rotation": [
+          0,
+          -50,
+          0
+        ]
+      },
+      "@sceneObject:Solar Console": {
+        "transform.position": [
+          418.92827930012936,
+          115,
+          455.9551477970534
+        ],
+        "transform.rotation": [
+          -22,
+          50,
+          0
+        ]
+      },
+      "@sceneObject:Tank": {
+        "transform.position": [
+          -201,
+          0,
+          97
+        ]
+      },
+      "@sceneObject:Panel Tag": {
+        "transform.rotation": [
+          -10,
+          50,
+          0
+        ]
+      },
+      "@sceneObject:North Ring": {
+        "transform.position": [
+          30,
+          3,
+          116
+        ]
+      }
+    },
+    "create": [
+      {
+        "id": "$temp:sign",
+        "name": "Tank ID",
+        "parentId": "@sceneObject:Tank",
+        "transform": {
+          "position": [
+            0,
+            133,
+            71
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "$temp:legend",
+        "name": "Beam Legend",
+        "parentId": "@sceneObject:LoomLine",
+        "transform": {
+          "position": [
+            -68,
+            108,
+            -90
+          ],
+          "rotation": [
+            -8,
+            50,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "layoutApplied": {
+    "_metadata": {
+      "executionTimeMs": 1445
+    },
+    "applied": 9,
+    "command": "apply",
+    "errors": [],
+    "filePath": "D:/LoomLine-SPECS/.virtual-scene.json",
+    "idMapping": {
+      "$temp:legend": "11d324c9-bf57-4861-ac3c-e0233186c6cd",
+      "$temp:sign": "99832ff8-8a57-428b-b731-5af55a5bad19"
+    }
+  },
+  "visual": {
+    "logFile": "C:/Users/adeel/AppData/Local/Snap/Lens Studio/logs/LensStudioLog-2026-12-30-18-24-27-778-bf876.txt",
+    "status": "succeeded"
+  },
+  "visualLogExtract": {
+    "mode": "refresh",
+    "status": "timeout",
+    "logTag": "Preview 1",
+    "firstActivityAtMs": null,
+    "windowElapsedMs": 0,
+    "errors": [
+      "W 21:40:18.558 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:67] Warning on 'getFilteredPinchDownEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version.",
+      "W 21:40:18.559 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:75] Warning on 'getFilteredPinchUpEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version.",
+      "W 21:40:23.630 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version.",
+      "W 21:40:23.712 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version."
+    ],
+    "prints": [
+      "I 21:40:23.531 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.566 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}"
+    ]
+  },
+  "visual-check": {
+    "panelTitle": "Preview 1",
+    "pluginId": "Snap.Plugin.Gui.PreviewPanel",
+    "originalWidth": 1466,
+    "originalHeight": 1590,
+    "width": 922,
+    "height": 1000,
+    "maxDimension": 1000,
+    "resized": true,
+    "message": "Successfully captured screenshot from panel: Preview 1. Downscaled from 1466x1590 to 922x1000; if you need more detail, pass maxDimension: 1590 for full resolution."
+  },
+  "visualSave": "Tool execution failed: Execution Failed\n{\"status\":\"Execution Failed\",\"error\":\"Execution timed out.\",\"console\":[]}",
+  "visualReadyCheckExtract": {
+    "mode": "tail",
+    "status": "success",
+    "firstActivityAtMs": null,
+    "errors": [
+      "W 21:40:18.558 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:67] Warning on 'getFilteredPinchDownEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:18.559 [Preview 1] [setupPinchApi@c67fc993-37ce-45c0-bf12-d779d147a6be/e0d8a5e8bcc23851524b394ef0b44ebc/Data/Providers/HandInputData/GestureProvider/PinchDetection/DetectionStrategies/HciPinchDetectionStrategy.js:75] Warning on 'getFilteredPinchUpEvent': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:23.630 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:23.712 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version. (×2)",
+      "W 21:40:38.965 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'CursorVisual' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×8)",
+      "W 21:40:40.125 [CamPlat.LensCore.Scn.Infrastructure] [SceneMaterialBatcher] 'North Mark' batching retries exhausted (param=4 texture=4 retries=5) - visual stays unbatched (×2)"
+    ],
+    "prints": [
+      "I 21:40:23.531 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:23.566 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}",
+      "I 21:40:35.699 [Preview 1] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready",
+      "I 21:40:35.737 [Preview 1] [Assets/Scripts/LoomLineMain.ts:220] LoomLine | initial {\"pose\":{\"x\":-68,\"z\":-90,\"tilt\":20,\"yaw\":180},\"lat\":30.2,\"month\":12,\"hour\":12,\"north\":0,\"day\":true,\"alt\":36.380109593702294,\"shadow\":0,\"groups\":[10,0,0],\"beam\":0.5551527192957564,\"obstructedBy\":\"Tank\",\"clear\":false,\"baseline\":0.4299842581784432,\"window\":{\"daylight\":11,\"blocked\":7,\"beam\":0.4299842581784432,\"clear\":false},\"chimes\":0,\"detents\":0,\"target\":30,\"season\":\"Winter\",\"setup\":false}"
+    ]
+  },
+  "visualPanelCheck": {
+    "index": 0,
+    "isPrimary": true,
+    "open": true,
+    "previewCount": 1,
+    "title": "Preview 1"
+  },
+  "workTargets": {
+    "_metadata": {
+      "executionTimeMs": 548,
+      "previewName": "Preview 1"
+    },
+    "data": {
+      "sceneObjects": {
+        "matches": [
+          {
+            "summary": {
+              "childCount": 0,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Interactable",
+                "AudioComponent"
+              ],
+              "enabled": true,
+              "name": "PV Module",
+              "parentName": "LoomLine",
+              "parentUniqueId": "6738317103626930276:-6877382787526117461",
+              "uniqueId": "5564391772781363400:-8592783241846233447"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 105.23446655273438,
+                "y": -130.6758575439453,
+                "z": -859.94189453125
+              },
+              "worldRotation": {
+                "w": 0.7424039840698242,
+                "x": -0.5198368430137634,
+                "y": -0.34618866443634033,
+                "z": -0.24240392446517944
+              },
+              "worldScale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "June",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "-8067346248786424725:-8693032037796742708"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -26.500125885009766,
+                "y": -52.40388488769531,
+                "z": -137.0489044189453
+              },
+              "worldRotation": {
+                "w": 0.981627345085144,
+                "x": -0.19080904126167297,
+                "y": 0,
+                "z": 0
+              },
+              "worldScale": {
+                "x": 1.0000001192092896,
+                "y": 1,
+                "z": 1.0000001192092896
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "December",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "4839667362938439958:-6353039485228325207"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -12.900123596191406,
+                "y": -52.40388488769531,
+                "z": -137.0489044189453
+              },
+              "worldRotation": {
+                "w": 0.981627345085144,
+                "x": -0.19080904126167297,
+                "y": 0,
+                "z": 0
+              },
+              "worldScale": {
+                "x": 1.0000001192092896,
+                "y": 1,
+                "z": 1.0000001192092896
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "09h",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "4945100912496625192:-5555136063701764159"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -1.8001221418380737,
+                "y": -52.40388488769531,
+                "z": -137.0489044189453
+              },
+              "worldRotation": {
+                "w": 0.981627345085144,
+                "x": -0.19080904126167297,
+                "y": 0,
+                "z": 0
+              },
+              "worldScale": {
+                "x": 1.0000001192092896,
+                "y": 1,
+                "z": 1.0000001192092896
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "12h",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "7747523598002110854:-6120907500422091788"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 6.79987907409668,
+                "y": -52.40388488769531,
+                "z": -137.0489044189453
+              },
+              "worldRotation": {
+                "w": 0.981627345085144,
+                "x": -0.19080904126167297,
+                "y": 0,
+                "z": 0
+              },
+              "worldScale": {
+                "x": 1.0000001192092896,
+                "y": 1,
+                "z": 1.0000001192092896
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "15h",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "4652361529423187186:-7208356819126474495"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 15.399879455566406,
+                "y": -52.40388488769531,
+                "z": -137.0489044189453
+              },
+              "worldRotation": {
+                "w": 0.981627345085144,
+                "x": -0.19080904126167297,
+                "y": 0,
+                "z": 0
+              },
+              "worldScale": {
+                "x": 1.0000001192092896,
+                "y": 1,
+                "z": 1.0000001192092896
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "Site",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "-5122434099189103364:-6047710214963930393"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 26.499881744384766,
+                "y": -52.40388488769531,
+                "z": -137.0489044189453
+              },
+              "worldRotation": {
+                "w": 0.981627345085144,
+                "x": -0.19080904126167297,
+                "y": 0,
+                "z": 0
+              },
+              "worldScale": {
+                "x": 1.0000001192092896,
+                "y": 1,
+                "z": 1.0000001192092896
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "Inspect",
+              "parentName": "Position Tools",
+              "parentUniqueId": "5773995399914669651:-5329368566414549633",
+              "uniqueId": "-6737627987103496878:-4751455968174789759"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -25.600126266479492,
+                "y": -59.63591766357422,
+                "z": -134.12696838378906
+              },
+              "worldRotation": {
+                "w": 0.981627345085144,
+                "x": -0.19080904126167297,
+                "y": 0,
+                "z": 0
+              },
+              "worldScale": {
+                "x": 1.0000001192092896,
+                "y": 1,
+                "z": 1.0000001192092896
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "Rotate",
+              "parentName": "Position Tools",
+              "parentUniqueId": "5773995399914669651:-5329368566414549633",
+              "uniqueId": "-8063107744525368176:-5713683590262943121"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -11.500123023986816,
+                "y": -59.63591766357422,
+                "z": -134.12696838378906
+              },
+              "worldRotation": {
+                "w": 0.981627345085144,
+                "x": -0.19080904126167297,
+                "y": 0,
+                "z": 0
+              },
+              "worldScale": {
+                "x": 1.0000001192092896,
+                "y": 1,
+                "z": 1.0000001192092896
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 3,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Slider",
+                "Interactable",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "Tilt",
+              "parentName": "Position Tools",
+              "parentUniqueId": "5773995399914669651:-5329368566414549633",
+              "uniqueId": "8141189211010649410:-8736310141301513168"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 14.09988021850586,
+                "y": -59.63591766357422,
+                "z": -134.12696838378906
+              },
+              "worldRotation": {
+                "w": 0.981627345085144,
+                "x": -0.19080904126167297,
+                "y": 0,
+                "z": 0
+              },
+              "worldScale": {
+                "x": 1.0000001192092896,
+                "y": 1,
+                "z": 1.0000001192092896
+              }
+            }
+          }
+        ],
+        "totalScanned": 260
+      }
+    }
+  },
+  "visualSaveRetry": "Tool execution failed: Execution Failed\n{\"status\":\"Execution Failed\",\"error\":\"Execution timed out.\",\"console\":[]}"
+}

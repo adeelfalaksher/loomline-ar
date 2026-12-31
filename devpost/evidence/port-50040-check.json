@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-31T16:02:17+05:00",
+  "project": "D:/LoomLine-SPECS/BaseTemplate.esproj",
+  "gate": {
+    "status": "blocked",
+    "reason": "mcp_plugin_off",
+    "stage": "Official Lens Studio tool discovery",
+    "detail": "No ExecuteEditorCode binding was exposed to this session. The router label describes the missing tool. Editor and LEAF plugin settings could not be queried.",
+    "diagnosticRan": false,
+    "saveRan": false,
+    "observedProject": null,
+    "editorVersion": null,
+    "authorization": null
+  },
+  "localChecks": {
+    "process": {
+      "id": 7352,
+      "path": "C:/Program Files/Snap Inc/Lens Studio/Lens Studio.exe",
+      "responding": true
+    },
+    "codexMcpGet": {
+      "name": "lens-studio",
+      "enabled": true,
+      "transport": "streamable_http",
+      "url": "http://localhost:50040/mcp"
+    },
+    "gitCheckIgnore": [
+      ".codex/config.toml",
+      ".mcp.json"
+    ]
+  },
+  "toolDiscovery": {
+    "server": "lens-studio",
+    "listedResources": [],
+    "listedResourceTemplates": [],
+    "matchingToolNames": [],
+    "unavailable": [
+      "ExecuteEditorCode",
+      "leaf_status",
+      "RecompileTypeScriptTool",
+      "RunAndCollectLogsTool",
+      "PreviewInteractTool",
+      "CapturePanelScreenshotTool"
+    ]
+  },
+  "native": {
+    "recompileCalls": 0,
+    "previewCalls": 0,
+    "recoveryRetries": 0,
+    "newCaptures": [],
+    "sceneModified": false
+  },
+  "leaf": {
+    "currentStatus": null,
+    "trust": null,
+    "packageFile": "Packages/Leaf.lspkg",
+    "lastRecordedVersion": "4.0.1",
+    "previousStatusSource": "recovery.json#leafNow",
+    "previousPluginInstalled": false,
+    "staged": "devpost/leaf",
+    "moved": false,
+    "passed": 0,
+    "failed": 0,
+    "unrun": [
+      "DC-1",
+      "DC-2",
+      "DC-3",
+      "DC-4",
+      "DC-5",
+      "DC-6",
+      "DC-7"
+    ]
+  },
+  "offline": {
+    "command": "npm.cmd test",
+    "exitCode": 0,
+    "output": "vitest-2026-12-31.txt",
+    "core": 14,
+    "controllerWithHostDoubles": 6,
+    "savedSceneAndAudio": 4,
+    "passed": 24,
+    "failed": 0
+  },
+  "screenshotEvidence": {
+    "new": 0,
+    "priorCaptureDate": "2026-12-30",
+    "priorExamples": [
+      "initial.jpg",
+      "placement-view.jpg",
+      "tiltHigh-view.jpg",
+      "calibration-view.jpg"
+    ],
+    "scope": "Earlier build only. Live input, current rendering and audible playback remain unverified."
+  }
+}

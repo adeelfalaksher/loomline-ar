@@ -1,0 +1,125 @@
+{
+  "preLeaf": {
+    "nextStep": "Install or update the Leaf package to 4.0.0 or newer from the Lens Studio Asset Library. The LEAF plugin ships inside it and loads right away, without a restart. If Leaf 4.0.0 or newer is already in the project, check that the LEAF plugin is enabled and trusted in Plugin Manager.",
+    "pluginInstalled": false
+  },
+  "installLeaf": {
+    "alreadyInstalled": false,
+    "assetUUID": "3710b351-23cc-42fd-863a-416d66505957",
+    "installedAs": "Leaf",
+    "instantiatedEntities": [],
+    "legacy": false,
+    "message": "Package was installed. Review package Description and README for setup instructions.",
+    "outdated": false,
+    "package": {
+      "description": "LEAF is an automated testing framework for AR developers that helps validate Lens behavior. It enables developers to define repeatable test scenarios, simulate interactions, and catch regressions caused by Lens changes, UI updates, or platform evolution. The result is faster debugging, less manual device testing, and more reliable releases.",
+      "id": "3710b351-23cc-42fd-863a-416d66505957",
+      "name": "Leaf"
+    },
+    "version": {
+      "major": 4,
+      "minor": 0,
+      "patch": 1
+    }
+  },
+  "postLeaf": {
+    "nextStep": "Install or update the Leaf package to 4.0.0 or newer from the Lens Studio Asset Library. The LEAF plugin ships inside it and loads right away, without a restart. If Leaf 4.0.0 or newer is already in the project, check that the LEAF plugin is enabled and trusted in Plugin Manager.",
+    "pluginInstalled": false
+  },
+  "config": {
+    "cameraView": "Front",
+    "deviceName": "SPECS 27",
+    "inputSourcePath": "C:/Program Files/Snap Inc/Lens Studio/InteractiveResources.bundle/Scenes/Evening Outdoor",
+    "inputType": "Interactive",
+    "upscale": 1280
+  },
+  "initialPose": {
+    "cameraPose": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 348,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "message": "Current camera pose"
+  },
+  "plane": {
+    "changes": [
+      "inputType=Interactive",
+      "sourcePath=C:/Program Files/Snap Inc/Lens Studio/InteractiveResources.bundle/Scenes/Plane"
+    ],
+    "message": "Preview config updated: inputType=Interactive, sourcePath=C:/Program Files/Snap Inc/Lens Studio/InteractiveResources.bundle/Scenes/Plane"
+  },
+  "layout2": {
+    "modify": {
+      "@sceneObject:Camera Object": {
+        "_addComponents": [
+          {
+            "type": "AudioListenerComponent"
+          }
+        ]
+      },
+      "@sceneObject:LoomLine": {
+        "transform.position": [
+          74,
+          -170,
+          -635
+        ],
+        "transform.rotation": [
+          0,
+          -40,
+          0
+        ]
+      },
+      "@sceneObject:Solar Console": {
+        "transform.position": [
+          264.0637284427787,
+          112,
+          429.82246023317396
+        ],
+        "transform.rotation": [
+          -23,
+          40,
+          0
+        ]
+      },
+      "@sceneObject:North Ring": {
+        "transform.position": [
+          74,
+          3,
+          69
+        ]
+      },
+      "@sceneObject:Panel Tag": {
+        "transform.rotation": [
+          -16,
+          40,
+          0
+        ]
+      }
+    }
+  },
+  "assembly2": {
+    "_metadata": {
+      "executionTimeMs": 1756
+    },
+    "applied": 7,
+    "command": "apply",
+    "errors": [],
+    "filePath": "D:/LoomLine-SPECS/.virtual-scene.json",
+    "idMapping": {}
+  },
+  "refresh": {
+    "index": 0,
+    "message": "Refreshed preview index 0 (\"Preview 1\") and confirmed ready.",
+    "ready": true,
+    "refreshed": true,
+    "title": "Preview 1"
+  },
+  "framing": "Tool execution failed: Preview is not ready: some assets aren't ready or a script failed to compile.\n1. RunAndCollectLogsTool — surface TS/runtime errors.\n2. Fix any errors found (RecompileTypeScriptTool after TS edits).\n3. Retry once the preview renders again."
+}

@@ -1,0 +1,303 @@
+{
+  "gate": {
+    "console": [],
+    "returnValue": "{\"ok\":true,\"projectPath\":\"D:/LoomLine-SPECS/BaseTemplate.esproj\",\"targetPlatform\":\"Spectacles\",\"intendedPlatforms\":null,\"lensStudioPath\":\"C:/Program Files/Snap Inc/Lens Studio/Lens Studio.exe\",\"lensStudioVersion\":\"5.26.0.26121504\",\"isAuthorized\":false}",
+    "status": "Execution Succeeded"
+  },
+  "panels": {
+    "count": 2,
+    "previews": [
+      {
+        "backend": "panel",
+        "deviceName": "SPECS 27",
+        "index": 0,
+        "inputType": "Interactive",
+        "logTag": "Preview 1",
+        "title": "Preview 1"
+      },
+      {
+        "backend": "headless",
+        "deviceName": "SPECS 27",
+        "inputType": "Interactive",
+        "isDefault": true,
+        "logTag": "LensPreview Headless Preview",
+        "previewName": "Headless Preview",
+        "state": "open",
+        "title": "Headless Preview"
+      }
+    ]
+  },
+  "retryReady": {
+    "backend": "headless",
+    "isDefault": true,
+    "logTag": "LensPreview Headless Preview",
+    "message": "Refreshed preview \"Headless Preview\" and confirmed ready.",
+    "previewName": "Headless Preview",
+    "ready": true,
+    "refreshed": true
+  },
+  "retryArgs": {
+    "query": "{ sceneObjects(filter:{hasComponents:[\"Interactable\"],enabledOnly:true}) { matches { summary transform { worldPosition } } totalScanned } }",
+    "timeoutMs": 30000
+  },
+  "retry": {
+    "_metadata": {
+      "executionTimeMs": 5797,
+      "previewName": "Headless Preview"
+    },
+    "data": {
+      "sceneObjects": {
+        "matches": [
+          {
+            "summary": {
+              "childCount": 0,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Interactable",
+                "AudioComponent"
+              ],
+              "enabled": true,
+              "name": "PV Module",
+              "parentName": "LoomLine",
+              "parentUniqueId": "6738317103626930276:-6877382787526117461",
+              "uniqueId": "5564391772781363400:-8592783241846233447"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -14,
+                "y": -98.67585754394531,
+                "z": -233
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "June",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "-8067346248786424725:-8693032037796742708"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -18.5,
+                "y": -18.242538452148438,
+                "z": -137.48622131347656
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "December",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "4839667362938439958:-6353039485228325207"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -4.899999618530273,
+                "y": -18.242538452148438,
+                "z": -137.48622131347656
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "09h",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "4945100912496625192:-5555136063701764159"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 6.199999809265137,
+                "y": -18.242538452148438,
+                "z": -137.48622131347656
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "12h",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "7747523598002110854:-6120907500422091788"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 14.800000190734863,
+                "y": -18.242538452148438,
+                "z": -137.48622131347656
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "15h",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "4652361529423187186:-7208356819126474495"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 23.399999618530273,
+                "y": -18.242538452148438,
+                "z": -137.48622131347656
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "Site",
+              "parentName": "Solar Hours",
+              "parentUniqueId": "5453292242862361867:-5757374866238091518",
+              "uniqueId": "-5122434099189103364:-6047710214963930393"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 34.5,
+                "y": -18.242538452148438,
+                "z": -137.48622131347656
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "Inspect",
+              "parentName": "Position Tools",
+              "parentUniqueId": "5773995399914669651:-5329368566414549633",
+              "uniqueId": "-6737627987103496878:-4751455968174789759"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -17.600000381469727,
+                "y": -25.92403793334961,
+                "z": -136.1317596435547
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 2,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Button",
+                "Interactable",
+                "ElementContent",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "Rotate",
+              "parentName": "Position Tools",
+              "parentUniqueId": "5773995399914669651:-5329368566414549633",
+              "uniqueId": "-8063107744525368176:-5713683590262943121"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": -3.5,
+                "y": -25.92403793334961,
+                "z": -136.1317596435547
+              }
+            }
+          },
+          {
+            "summary": {
+              "childCount": 3,
+              "componentTypes": [
+                "RenderMeshVisual",
+                "ScriptComponent",
+                "Slider",
+                "Interactable",
+                "FlexItem"
+              ],
+              "enabled": true,
+              "name": "Tilt",
+              "parentName": "Position Tools",
+              "parentUniqueId": "5773995399914669651:-5329368566414549633",
+              "uniqueId": "8141189211010649410:-8736310141301513168"
+            },
+            "transform": {
+              "worldPosition": {
+                "x": 22.100000381469727,
+                "y": -25.92403793334961,
+                "z": -136.1317596435547
+              }
+            }
+          }
+        ],
+        "totalScanned": 159
+      }
+    }
+  }
+}

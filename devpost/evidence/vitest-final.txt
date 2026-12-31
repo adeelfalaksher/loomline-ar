@@ -1,0 +1,27 @@
+
+> loomline-specs@0.1.0 test
+> vitest run tests --maxWorkers=1 --no-file-parallelism --reporter=verbose
+
+
+ RUN  v2.1.8 D:/LoomLine-SPECS
+
+ ✓ tests/core.test.ts > solar time, horizon and reference axes > includes leap days except ordinary centuries
+ ✓ tests/core.test.ts > solar time, horizon and reference axes > accounts for longitude and equation of time once, wrapping UTC
+ ✓ tests/core.test.ts > solar time, horizon and reference axes > matches noon zenith-distance estimates within a half degree
+ ✓ tests/core.test.ts > solar time, horizon and reference axes > reverses east to west and handles grazing and polar rays
+ ✓ tests/core.test.ts > solar time, horizon and reference axes > compares ground-only headings and rejects unreliable marks
+ ✓ tests/core.test.ts > solar time, horizon and reference axes > uses 3D gaze with a 35 degree threshold and stable behind cue
+ ✓ tests/core.test.ts > solar time, horizon and reference axes > flips seasons and clamps the latitude heuristic
+ ✓ tests/core.test.ts > centimetre geometry > rejects misses, parallel and backwards rays, keeps edge hits
+ ✓ tests/core.test.ts > centimetre geometry > projects real box extents and clips the roof
+ ✓ tests/core.test.ts > centimetre geometry > pitches the entire module with an orthogonal normal, hinge at 20
+ ✓ tests/core.test.ts > centimetre geometry > keeps handles on roof and rejects obstacle overlap and tunneling
+ ✓ tests/core.test.ts > screening proxy and window > identifies tank blockage from samples, with independent group counts
+ ✓ tests/core.test.ts > screening proxy and window > finds a reachable 11-sample recovery with same roof and sun
+ ✓ tests/core.test.ts > screening proxy and window > rejects night, invalid layouts, and back faces as beam sources
+
+ Test Files  1 passed (1)
+      Tests  14 passed (14)
+   Start at  21:51:08
+   Duration  4.11s (transform 519ms, setup 0ms, collect 531ms, tests 172ms, environment 1ms, prepare 550ms)
+

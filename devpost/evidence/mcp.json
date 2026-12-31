@@ -1,0 +1,128 @@
+{
+  "ExecuteEditorCode / specs-project-init": "projectPath=D:/LoomLine-SPECS/BaseTemplate.esproj, isAuthorized=false, targetPlatform=Spectacles, installedPackages=4, deviceTracking=World, sikInstalled=true, uikitInstalled=true, sikPrefab=true",
+  "VirtualScene / create": {
+    "_metadata": {
+      "executionTimeMs": 961
+    },
+    "applied": 39,
+    "command": "apply",
+    "errors": [],
+    "filePath": "D:/LoomLine-SPECS/.virtual-scene.json",
+    "idMapping": {
+      "$temp:obj0": "5d834fb4-619f-4864-a08e-a0caed1eb7ab",
+      "$temp:obj0:ScriptComponent#0": "6c0ac40f-13d1-43d0-b274-5195281c6ae3",
+      "$temp:obj1": "f362530c-4e16-4852-81b0-7232627ac6de",
+      "$temp:obj10": "87fd6033-5c0e-423b-bbaa-928a4350834b",
+      "$temp:obj11": "17f3cee8-9f6b-473d-837f-e3173946a4fe",
+      "$temp:obj12": "4187e4c6-69f9-469d-a8dc-3520c0596ca9",
+      "$temp:obj13": "1741a9df-f784-4dc4-be8a-ccb74efaaedb",
+      "$temp:obj14": "dcefe1d4-6576-45a3-9da5-a39a19385142",
+      "$temp:obj15": "eb8703d4-b7e7-4a50-89ef-f53203d5b25c",
+      "$temp:obj16": "9a0fcee2-09db-4b29-b154-2dcd1a2ac8a0",
+      "$temp:obj17": "f91a045f-65e2-4555-a6de-e0b4c2f35a9e",
+      "$temp:obj18": "4badfc66-f034-4d0b-b019-b210231dcf02",
+      "$temp:obj19": "900b0754-5101-4c6b-875c-256b5608f9cc",
+      "$temp:obj2": "ef3720a0-9f5d-48cd-8294-37ce3bdf3288",
+      "$temp:obj20": "4329f3d3-2eff-4916-a7d5-783f7eef66a9",
+      "$temp:obj21": "44a08714-63d2-4628-b2e8-312eb41837c1",
+      "$temp:obj22": "6b84bbaa-0bdf-4186-ab0e-2b0eee512bf4",
+      "$temp:obj23": "40908229-67f6-4cf2-9bf6-c5aa1db3a901",
+      "$temp:obj24": "b8e97553-9c7c-44fc-ac12-379a0492dae7",
+      "$temp:obj25": "50215a39-6aa7-4653-b60a-478669ba5d7f",
+      "$temp:obj26": "a27f230b-0ff7-4552-be0f-6ff8a3082b81",
+      "$temp:obj27": "901a1639-fddd-4490-b0b4-eb0c0b66126f",
+      "$temp:obj28": "70fb5074-1b88-4d42-86c2-6436a414a430",
+      "$temp:obj29": "b3b866c2-a0d3-4987-908a-1efe185059c4",
+      "$temp:obj3": "5e77f8c5-30b1-487b-ae7d-bec4389198ab",
+      "$temp:obj30": "2e1fb6c0-32e4-4392-9abe-d89c9fcbc7bf",
+      "$temp:obj31": "5ca14004-870c-470f-980f-984ed05819d6",
+      "$temp:obj32": "a7d12865-9e6b-4866-9464-f6d39b5db584",
+      "$temp:obj33": "44e6aa1c-1991-4488-8e8d-3f9b3f0f6467",
+      "$temp:obj34": "b7bf073d-a39d-4766-b5ee-82a32bb5f305",
+      "$temp:obj35": "7e63490f-fc8d-4e25-bbab-911a632e6624",
+      "$temp:obj36": "af82444d-dc24-4c75-b281-e5a4f007de76",
+      "$temp:obj4": "83882d33-49c4-4af3-a29a-5a4d8160dd90",
+      "$temp:obj5": "ca12be90-48e0-4db1-ae9e-99b79c0871fb",
+      "$temp:obj6": "f68f33fc-32eb-4e26-8dd8-adf09ce94aca",
+      "$temp:obj7": "be69ac9b-db3f-44e8-8f8c-1f4d6c05810d",
+      "$temp:obj8": "4d38b0d5-ffbd-40c8-88c0-4d2b05d36699",
+      "$temp:obj9": "888ab6ca-ec60-4f85-bf22-0156417c228a"
+    }
+  },
+  "VirtualScene / first wiring attempt": {
+    "_metadata": {
+      "executionTimeMs": 363
+    },
+    "applied": 0,
+    "command": "apply",
+    "errors": [
+      {
+        "message": "LoomLineMain#0 not found (only 0 of type)",
+        "op": "modify",
+        "propertyPath": "components.LoomLineMain.cameraObject",
+        "targetId": "@sceneObject:LoomLine"
+      },
+      {
+        "message": "LoomLineMain#0 not found (only 0 of type)",
+        "op": "modify",
+        "propertyPath": "components.LoomLineMain.clearSound",
+        "targetId": "@sceneObject:LoomLine"
+      },
+      {
+        "message": "LoomLineMain#0 not found (only 0 of type)",
+        "op": "modify",
+        "propertyPath": "components.LoomLineMain.material",
+        "targetId": "@sceneObject:LoomLine"
+      },
+      {
+        "message": "LoomLineMain#0 not found (only 0 of type)",
+        "op": "modify",
+        "propertyPath": "components.LoomLineMain.targetSound",
+        "targetId": "@sceneObject:LoomLine"
+      }
+    ],
+    "filePath": "D:/LoomLine-SPECS/.virtual-scene.json",
+    "idMapping": {}
+  },
+  "VirtualScene / corrected wiring": {
+    "_metadata": {
+      "executionTimeMs": 942
+    },
+    "applied": 4,
+    "command": "apply",
+    "errors": [],
+    "filePath": "D:/LoomLine-SPECS/.virtual-scene.json",
+    "idMapping": {}
+  },
+  "RecompileTypeScriptTool": "succeeded",
+  "RunAndCollectLogsTool / startup messages": {
+    "errors": [
+      "W 19:05:40.881 [CamPlat.LensCore.Scn.Components] Audio Listener component has to be added to your scene for spatial audio to take effect. Try adding it to the object with Camera or Head! (×30)",
+      "W 19:05:41.268 [LensPreview Headless Preview] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version.",
+      "W 19:05:41.306 [LensPreview Headless Preview] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/3d0690e2667a5969d5503a21e1f64466/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version.",
+      "W 19:05:41.958 [CamPlat.LensCore.Graphics] [serializePipelineCache] cannot replace C:/Users/adeel/AppData/Local/Snap/Lens Studio/cache/shader_cache/sg_1447296431681335861066736.glsl: Access is denied. (×2)"
+    ],
+    "prints": [
+      "I 19:05:41.225 [LensPreview Headless Preview] [Assets/Scripts/LoomLineMain.ts:56] LoomLine | Preview rooftop ready"
+    ]
+  },
+  "PreviewPanelTool": {
+    "index": 0,
+    "message": "Refreshed preview index 0 (\"Preview 1\") and confirmed ready.",
+    "ready": true,
+    "refreshed": true,
+    "title": "Preview 1"
+  },
+  "CapturePanelScreenshotTool": {
+    "panelTitle": "Headless Preview",
+    "pluginId": "Snap.Plugin.Gui.PreviewPanel",
+    "originalWidth": 1590,
+    "originalHeight": 1590,
+    "width": 1120,
+    "height": 1120,
+    "maxDimension": 1120,
+    "resized": true,
+    "message": "Successfully captured screenshot from panel: Headless Preview. Downscaled from 1590x1590 to 1120x1120; if you need more detail, pass maxDimension: 1590 for full resolution."
+  },
+  "QueryRuntimeSceneTool": "Tool execution failed: AiPreviewAgent handler was installed but didn't respond after the preview reset. The lens may still be reloading. Retry the tool; if it persists, the lens-side AgentInspectScript may not be running."
+}

@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/262254ed-68c6-4094-8fee-7f85056e2ae1>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 7923e58c-796d-4167-8a19-b869090cb69e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 7923e58c-796d-4167-8a19-b869090cb69e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 14c4e185-259c-4d83-b3c9-129d7f4d78d8
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/14c4e185-259c-4d83-b3c9-129d7f4d78d8>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 7b31c99a-d7fd-43d2-b115-cdd9731bfc22
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    clearSound: false
+    debugColliders: false
+    material: false
+    targetSound: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      clearSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      targetSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      debugColliders: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject cameraObject
+    - // @input Asset.Material material
+    - // @input Asset.AudioTrackAsset clearSound
+    - // @input Asset.AudioTrackAsset targetSound
+    - // @input bool debugColliders

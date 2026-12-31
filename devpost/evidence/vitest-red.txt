@@ -1,0 +1,21 @@
+
+> loomline-specs@0.1.0 test
+> vitest run tests --maxWorkers=1 --no-file-parallelism --reporter=verbose
+
+
+ RUN  v2.1.8 D:/LoomLine-SPECS
+
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/core.test.ts [ tests/core.test.ts ]
+Error: Failed to load url ../Assets/Scripts/Core/Solar (resolved id: ../Assets/Scripts/Core/Solar) in D:/LoomLine-SPECS/tests/core.test.ts. Does the file exist?
+ ❯ loadAndTransform node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51969:17
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  18:58:16
+   Duration  6.30s (transform 4.44s, setup 0ms, collect 0ms, tests 0ms, environment 1ms, prepare 462ms)
+
