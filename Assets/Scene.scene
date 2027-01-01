@@ -1216,6 +1216,7 @@
     - !<own> 11d324c9-bf57-4861-ac3c-e0233186c6cd
   Components:
     - !<own> 6c0ac40f-13d1-43d0-b274-5195281c6ae3
+    - !<own> cf461f8e-b76d-4477-8c9a-64965cea285c
 - !<SceneObject/5e77f8c5-30b1-487b-ae7d-bec4389198ab>
   PrefabRemaps:
     []
@@ -2569,6 +2570,22 @@
     - !<own> 650dc0b4-8d22-4aab-87b4-d8e56fb59a67
   Components:
     - !<own> 0847d2bb-a13f-4c4a-a404-169f67308f6f
+- !<ScriptComponent/cf461f8e-b76d-4477-8c9a-64965cea285c>
+  PrefabRemaps:
+    []
+  Name: LeafIndex
+  Enabled: true
+  ScriptAsset: !<reference> 1c7cacc5-0c55-4326-9f84-d6b7390a1229
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/d08269e3-acd4-4156-b5b9-477ca259611d>
   PrefabRemaps:
     []

@@ -1,0 +1,42 @@
+
+> loomline-specs@0.1.0 test
+> vitest run tests --maxWorkers=1 --no-file-parallelism --reporter=verbose --run
+
+
+ RUN  v2.1.8 D:/LoomLine-SPECS
+
+ Î“Â£Ã´ tests/controller.test.ts > LoomLine controller with recorded host calls > sweeps 10Î“Ã‡Ã´40â”¬â–‘, requests one target tick and ignores an adjacent button release
+ Î“Â£Ã´ tests/controller.test.ts > LoomLine controller with recorded host calls > isolates the north ring, rotates Sydney's winter shadow and restores the panel
+ Î“Â£Ã´ tests/controller.test.ts > LoomLine controller with recorded host calls > suppresses clearance and beam at polar winter slider endpoint 0
+ Î“Â£Ã´ tests/controller.test.ts > LoomLine controller with recorded host calls > suppresses clearance and beam at polar winter slider endpoint 1
+ Î“Â£Ã´ tests/controller.test.ts > LoomLine controller with recorded host calls > shows the cue on the correct side beyond 35â”¬â–‘, hides it on return and in calibration
+ Î“Â£Ã´ tests/controller.test.ts > LoomLine controller with recorded host calls > requests one chime only after a clear release and keeps the original baseline
+ Î“Â£Ã´ tests/core.test.ts > solar time, horizon and reference axes > includes leap days except ordinary centuries
+ Î“Â£Ã´ tests/core.test.ts > solar time, horizon and reference axes > accounts for longitude and equation of time once, wrapping UTC
+ Î“Â£Ã´ tests/core.test.ts > solar time, horizon and reference axes > matches noon zenith-distance estimates within a half degree
+ Î“Â£Ã´ tests/core.test.ts > solar time, horizon and reference axes > reverses east to west and handles grazing and polar rays
+ Î“Â£Ã´ tests/core.test.ts > solar time, horizon and reference axes > compares ground-only headings and rejects unreliable marks
+ Î“Â£Ã´ tests/core.test.ts > solar time, horizon and reference axes > uses 3D gaze with a 35 degree threshold and stable behind cue
+ Î“Â£Ã´ tests/core.test.ts > solar time, horizon and reference axes > flips seasons and clamps the latitude heuristic
+ Î“Â£Ã´ tests/core.test.ts > centimetre geometry > rejects misses, parallel and backwards rays, keeps edge hits
+ Î“Â£Ã´ tests/core.test.ts > centimetre geometry > projects real box extents and clips the roof
+ Î“Â£Ã´ tests/core.test.ts > centimetre geometry > pitches the entire module with an orthogonal normal, hinge at 20
+ Î“Â£Ã´ tests/core.test.ts > centimetre geometry > keeps handles on roof and rejects obstacle overlap and tunneling
+ Î“Â£Ã´ tests/core.test.ts > screening proxy and window > identifies tank blockage from samples, with independent group counts
+ Î“Â£Ã´ tests/core.test.ts > screening proxy and window > finds a reachable 11-sample recovery with same roof and sun
+ Î“Â£Ã´ tests/core.test.ts > screening proxy and window > rejects night, invalid layouts, and back faces as beam sources
+stdout | tests/scene.test.ts > saved scene and local assets > connects clearSound to a non-silent 16-bit PCM clip
+Clear { channels: 2, rate: 44100, duration: 1.6999773242630385, peak: 17683 }
+
+stdout | tests/scene.test.ts > saved scene and local assets > connects targetSound to a non-silent 16-bit PCM clip
+Detent { channels: 1, rate: 44100, duration: 0.08, peak: 26852 }
+
+ Î“Â£Ã´ tests/scene.test.ts > saved scene and local assets > places the tank, vent and parapet at the positions used for ray tests
+ Î“Â£Ã´ tests/scene.test.ts > saved scene and local assets > binds the enabled script to the camera with its enabled audio listener
+ Î“Â£Ã´ tests/scene.test.ts > saved scene and local assets > connects clearSound to a non-silent 16-bit PCM clip
+ Î“Â£Ã´ tests/scene.test.ts > saved scene and local assets > connects targetSound to a non-silent 16-bit PCM clip
+
+ Test Files  3 passed (3)
+      Tests  24 passed (24)
+   Start at  13:56:14
+   Duration  10.09s (transform 3.70s, setup 0ms, collect 3.94s, tests 326ms, environment 2ms, prepare 2.47s)
