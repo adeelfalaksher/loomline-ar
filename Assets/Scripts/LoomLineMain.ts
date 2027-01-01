@@ -6,6 +6,8 @@ import {START,Pose,evaluate,place,safeMove,valid,windowAt} from "./Core/Roof"
 import {RoofView,percent} from "./RoofView"
 import {Controls} from "./Controls"
 import {node} from "./Batch"
+import {SensorBridge} from "./SensorBridge"
+import {TimingWindow} from "./Core/Calibration"
 
 @component
 export class LoomLineMain extends BaseScriptComponent {
@@ -40,6 +42,14 @@ export class LoomLineMain extends BaseScriptComponent {
   private first=true
   private sliderTime=-1
   private audioCheck=0
+  private sensors:SensorBridge|null=null
+  private hardware=false
+  private gps=false
+  private northLocked=false
+  private manualSite=false
+  private manualNorth=false
+  private timing=new TimingWindow()
+  private timingSamples=0
 
   onAwake(){
     this.createEvent("OnStartEvent").bind(()=>{
@@ -56,10 +66,26 @@ export class LoomLineMain extends BaseScriptComponent {
       this.grab(this.view.ring,new vec3(65,5,65),true)
       this.refresh()
       print("LoomLine | Preview rooftop ready")
+      this.hardware=!global.deviceInfoSystem.isEditor()&&global.deviceInfoSystem.isSpectacles()
+      if(this.hardware){
+        this.setup=true
+        this.sensors=new SensorBridge(root,this.cameraObject,
+          lat=>{if(!this.manualSite){this.lat=lat;this.month=winter(lat);this.gps=true;this.dirty=true}},
+          north=>{if(!this.manualNorth){this.north=north;this.northLocked=true;this.dirty=true}},
+          message=>print("LoomLine | "+message))
+        this.sensors.start()
+        const retry=this.createEvent("DelayedCallbackEvent")
+        retry.bind(()=>this.sensors?.requestFix());retry.reset(10)
+        this.createEvent("OnDestroyEvent").bind(()=>this.sensors?.stop())
+      }
       this.log("initial")
       this.createEvent("LateUpdateEvent").bind(()=>{
         if(this.dirty && getTime()-this.lastDraw>=0.08)this.refresh()
         this.view.gaze(this.cameraObject)
+        if(this.timingSamples<3){
+          const result=this.timing.add(getDeltaTime())
+          if(result){this.timingSamples++;print("LoomLine | Update timing "+JSON.stringify(result))}
+        }
         if(this.audioCheck>0){
           this.audioCheck--
           if(this.chime.isPlaying() || this.click.isPlaying()){
@@ -106,7 +132,7 @@ export class LoomLineMain extends BaseScriptComponent {
     const move=(d:vec3)=>{
       if(!active)return
       if(ring){
-        this.north=wrap(this.north+d.x*3)
+        this.manualNorth=true;this.northLocked=false;this.north=wrap(this.north+d.x*3)
       }else{
         // Map hand motion into the rotated deck. A downward drag pulls the panel closer.
         const cam=this.cameraObject.getTransform()
@@ -148,17 +174,17 @@ export class LoomLineMain extends BaseScriptComponent {
       case "Back":this.setup=false;break
       case "Inspect":this.inspect=!this.inspect;break
       case "City":
-        this.city=(this.city+1)%cities.length
+        this.manualSite=true;this.gps=false;this.city=(this.city+1)%cities.length
         this.lat=cities[this.city].lat
         this.month=winter(this.lat)
         break
       case "Latitude":
-        this.lat=Math.round(v*178-89)
+        this.manualSite=true;this.gps=false;this.lat=Math.round(v*178-89)
         this.month=winter(this.lat)
         break
-      case "NorthReset":this.north=0;break
+      case "NorthReset":this.manualNorth=true;this.northLocked=false;this.north=0;break
       case "Reset":
-        this.pose={...START};this.north=0;this.hour=12;this.city=0;this.lat=30.2
+        this.manualSite=true;this.manualNorth=true;this.gps=false;this.northLocked=false;this.pose={...START};this.north=0;this.hour=12;this.city=0;this.lat=30.2
         this.month=12;this.inspect=false;this.setup=false;this.confirmed=false
         break
       case "Face":case "Rotate":{
@@ -211,7 +237,7 @@ export class LoomLineMain extends BaseScriptComponent {
     this.view.shadows(s,this.month,this.lat,this.north,this.inspect)
     this.view.drawPanel(this.pose,now,this.clear,this.inspect,s.day)
     this.view.ringView(this.setup,this.north)
-    const site=this.lat===cities[this.city].lat?cities[this.city].name:"Custom"
+    const site=this.gps?"GPS site":this.lat===cities[this.city].lat?cities[this.city].name:"Custom"
     const tilt=target(this.lat)
     const seasonName=season(this.lat,this.month)
     const date=(this.month===6?"Jun":"Dec")+" 21"
@@ -219,7 +245,7 @@ export class LoomLineMain extends BaseScriptComponent {
     const reason=now.hits.length?now.hits[0].box.name:"Open"
     const result=!available?"Unavailable · no daylight":this.clear?"Clear in sampled winter window":current.blocked+" / "+current.daylight+" winter times shaded"
     this.ui.sync(this.setup,site,this.lat,this.pose.tilt,this.inspect)
-    this.ui.headline.text="LOOMLINE    /    Simulated roof    ·    Preview    /    "+site
+    this.ui.headline.text="LOOMLINE / Simulated roof / "+(this.hardware?(this.northLocked?"Heading locked":"Manual north"):"Preview")+" / "+site
     this.ui.readout.text=this.setup?
       this.lat+"° lat   ·   "+seasonName+"   "+date+"   ·   North "+Math.round(this.north)+"°":
       seasonName+"   "+date+"   ·   "+this.hour+":00 solar   ·   "+Math.round(s.alt)+"° high   ·   Tilt "+tiltText
@@ -234,6 +260,7 @@ export class LoomLineMain extends BaseScriptComponent {
     this.lastDraw=start
   }
   private log(action:string){
+    if(this.hardware){print("LoomLine | "+action+" (local device; no location logged)");return}
     print("LoomLine | "+action+" "+JSON.stringify(this.snapshot()))
   }
   // Read-only telemetry for LEAF and the Preview logger. No test-only state changes.

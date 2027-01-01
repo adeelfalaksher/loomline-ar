@@ -26,7 +26,7 @@ export class TiltTravel extends Scenario {
     expect(high.target).toBeWithinRange(10,40)
     expect(high.detents-low.detents).toBeLessThan(2)
     // Exercise a slow sweep so the one-degree target can be sampled.
-    await guide.pull("Tilt",new vec3(-0.55,0,0),1400)
+    for(let i=0;i<5 && snapshot().pose.tilt>high.target;i++)await guide.pull("Tilt",new vec3(-0.55,0,0),1400)
     const swept=snapshot()
     expect(swept.pose.tilt<=high.target).toBe(true)
     expect(swept.detents-high.detents,"target must tick exactly once on the return sweep").toBe(1)

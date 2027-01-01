@@ -14,6 +14,8 @@ export class RoofView {
   private northLabel:Text
   private arrowHost:SceneObject
   private shadeKey=""
+  private cellsKey=""
+  private ringKey=""
   panel:SceneObject
   ring:SceneObject
   hover=false
@@ -118,6 +120,9 @@ export class RoofView {
     t.setLocalPosition(vec(f.center))
     t.setLocalRotation(quat.angleAxis((180-pose.yaw)*RAD,vec3.up()).multiply(quat.angleAxis((pose.tilt-90)*RAD,vec3.right())))
     const m=this.cells, rays=this.lines
+    const cellsKey=[this.hover,day,now.hits.map(h=>h.index).join(",")].join("/")
+    if(cellsKey!==this.cellsKey){
+    this.cellsKey=cellsKey
     m.box(p(0,0,-1.6),172,113,3.2,this.hover?gold:ice)
     const blocked=new Set(now.hits.map(h=>h.index))
     for(let i=0;i<60;i++){
@@ -133,6 +138,7 @@ export class RoofView {
       if(n)m.rect(x-26+26*n/20,-52.2,1.25,52*n/20,2.5,gold)
     }
     m.flush()
+    }
     const color=clear?teal:day?coral:ice
     const points=[[-86,-56.5],[86,-56.5],[86,56.5],[-86,56.5]]
     for(let i=0;i<4;i++){
@@ -172,6 +178,9 @@ export class RoofView {
     node(this.root,"Diagnostics").enabled=!on
     this.ring.enabled=on
     if(!on)return
+    const key=north+"/"+this.ringHover
+    if(this.ringKey===key)return
+    this.ringKey=key
     this.ring.getTransform().setLocalPosition(new vec3(-47,3,40))
     const m=this.compass
     const at=(angle:number,r:number)=>p(r*Math.sin(angle*RAD),0,-r*Math.cos(angle*RAD))

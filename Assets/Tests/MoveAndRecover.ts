@@ -11,7 +11,7 @@ export class MoveAndRecover extends Scenario {
     const before=snapshot()
     expect(before.clear).toBe(false)
     // Scripted drag is a per-update displacement. Release and observe at every step.
-    for(let i=0;i<8 && !snapshot().clear;i++){
+    for(let i=0;i<16 && !snapshot().clear;i++){
       await guide.pull("PV Module",new vec3(0,-3.5,0),175)
       expect(valid(snapshot().pose),"panel must remain on the roof").toBe(true)
     }

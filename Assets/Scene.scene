@@ -2577,12 +2577,12 @@
   Enabled: true
   ScriptAsset: !<reference> 1c7cacc5-0c55-4326-9f84-d6b7390a1229
   ScriptInputsDefault:
-    {}
+    localScenario: true
   ScriptTypesDefault:
     {}
   ScriptInputs:
     "":
-      {}
+      localScenario: ""
   ScriptTypes:
     "":
       {}

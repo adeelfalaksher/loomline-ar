@@ -43,3 +43,11 @@ node_modules/
 Plugins/**
 # Incomplete duplicate window capture
 devpost/evidence/preview-editor-2026-12-31.png
+
+# Local recording artifacts (gallery and final thumbnail are tracked)
+devpost/media/*.mp4
+devpost/media/narration-*.wav
+devpost/media/*.ass
+devpost/media/capture-start.txt
+devpost/media/preview-contact.jpg
+devpost/media/final-frame-check.jpg

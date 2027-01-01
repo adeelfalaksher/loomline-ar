@@ -12,13 +12,18 @@ LoomLine shows how a tank, parapet and vent can shade a 172 × 113 cm solar modu
 
 These are real Interactive Preview frames from December 30, before the final vent, calibration and slider changes. All sites, bearings and obstacles are simulated. The percentages describe a simplified direct-beam model. They cannot establish energy yield, actual diode operation or suitability for installation.
 
-## Verification on December 31
+## Verification on January 1, 2027
 
-- **[24 of 24 local tests passed](devpost/evidence/vitest-2026-12-31.txt)** across 14 core tests, six controller tests using simulated inputs and four saved scene and asset checks. The controller requested one chime after a clear release. Both sound files contain audio. Audible playback remains unconfirmed.
-- **Native verification is blocked.** The [CLAD check](devpost/evidence/port-50040-check.json) confirmed Codex has the project server enabled on port 50040. This session exposed neither `ExecuteEditorCode` nor `leaf_status`. The latest build, hit targets, slider isolation, ring, return cue and polar display still need Interactive Preview.
-- All [seven LEAF scenarios](devpost/leaf/LeafIndex.ts) remain staged. **0 passed, 0 failed, 7 unrun.** Leaf 4.0.1 installed previously. The current plugin and trust status are unknown.
+- 27/27 local Vitest cases passed, including the original 24 tests plus three sensor-input and timing checks.
+- All seven Done Criteria passed the final same-source native LEAF regression in consecutive fresh Interactive Preview runs. See [final native regression](devpost/evidence/leaf-final-regression-2027-01-01.txt), [final Vitest results](devpost/evidence/vitest-final-2027-01-01.txt) and [earlier native log](devpost/evidence/native-leaf-full-2027-01-01.txt).
+- Native Lens Studio 5.26.0 TypeScript compilation succeeded. The editor-side LEAF panel registration rejects the official plugin's `to_device` permission category on this build; we did not change its permission manifest. Instead, the editor-only `LeafIndex.localScenario` field runs the official packaged LEAF runtime manager from a fresh Interactive Preview. Leave it blank for ordinary play.
+- DC-5 uses genuine IK hand interactions; the test simulates walking close, crouching, and positioning the right hand within its actual reach limits. It never changes product state to make assertions pass.
+- The native audio API reported active clear and tilt cue playback. The real speaker output and device audio have not been independently recorded.
+- The first measured native update windows on the 8 GB laptop ranged approximately 8.3–16.5 updates/s, including startup and test work. This is script update timing, not display refresh or a physical SPECS FPS claim. Mesh rebuilds are skipped when cell masks or compass visuals are unchanged.
+- A device-only adapter now uses the official RawLocationModule and LocationService APIs, checks fix quality and reliable north-aligned heading, and keeps manual calibration available. Physical device measurements are not verified. The known rooftop is still simulated even in hardware mode; location does not map obstacles.
 
-See the [build log](devpost/BUILD_LOG.md) for the evidence by criterion and the [110-second shot plan](devpost/BUILD_LOG.md#110-second-interactive-preview-shot-plan) for a recording walkthrough.
+See the [build log](devpost/BUILD_LOG.md) and the [110-second shot plan](devpost/BUILD_LOG.md#110-second-interactive-preview-shot-plan). The DEMO scenario is a separate optional native input choreography, not an eighth done criterion. A 110-second 1080p demonstration was captured from actual Interactive Preview on January 1 with explanatory narration. [Final screenshot gallery](devpost/media/gallery) and [thumbnail](devpost/media/LoomLine_Final_Thumbnail_3x2.jpg) are from that capture. Video is provided separately for the owner to upload.
+
 
 ## Interactive Preview walkthrough
 
@@ -29,7 +34,7 @@ See the [build log](devpost/BUILD_LOG.md) for the evidence by criterion and the 
 
 ## Local checks
 
-With the locked dependencies installed, run `npm test` at the repository root. The [core tests](tests/core.test.ts) check geometry and solar calculations. The [controller tests](tests/controller.test.ts) exercise the real controller and view methods with stand-ins for Lens Studio objects. The [scene tests](tests/scene.test.ts) read saved transforms, audio references and WAV samples. Hand input, rendered output, sound playback and tracking require separate live checks. No hardware test, live location service, site survey or publication has been performed.
+With the locked dependencies installed, run `npm test` at the repository root. The [core tests](tests/core.test.ts) check geometry and solar calculations. The [controller tests](tests/controller.test.ts) exercise the real controller and view methods with stand-ins for Lens Studio objects. The [scene tests](tests/scene.test.ts) read saved transforms, audio references and WAV samples. Hand input, rendered output, sound playback and tracking require separate live checks. The device-only location service has been implemented, but no hardware test, site survey or Lens publication has been performed.
 
 ## Upstream starter template
 

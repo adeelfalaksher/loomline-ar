@@ -133,3 +133,46 @@ The submission thumbnail in [media/LoomLine_Thumbnail_3x2.jpg](media/LoomLine_Th
 - Native Preview rendered the original shaded Multan winter state after the save (17% sampled shade, 56% direct-beam proxy, A 10/20; B/C 0/20). Direct mouse interaction did not visibly change the selected season; latest live-screen verification was partly obscured by an unrelated WPS notification. No current end-to-end recording, audible chime, hardware GPS/compass or FPS validation claimed. No final Devpost submission performed.
 - Official Codex client subsequently completed: "Official Lens Studio MCP tools connected: None available"; "Available LEAF tools: None"; "Executed test IDs: None (0/7)." The client also reported a provider connection error. The editor's local port being open is not proof of MCP client tool availability.
 - A second documented plugin-location recovery used an exact, SHA-256-verified copy of all 61 official plugin files (0.28 MB) in a separate LoomLine-only local directory. Native Lens Studio again returned "Could not add the plugin location. Please check the log for details." The temporary duplicate was removed after rejection; the official project package is unchanged. No global plugin settings, permissions, deployment or publishing were changed.
+
+## January 1, 2027: native runtime verification and recovery
+
+The official editor plugin registration error was traced to the native CrashLog: `Failed to add plugin location: not a valid permission category: to_device`. The official plugin and package were not modified. The installed Leaf.lspkg contains the public DefaultScenarioManager and ScenarioConfig APIs. A guarded editor-only localScenario Inspector parameter starts the registered scenario through that manager, with fail-fast diagnostics, on a fresh Preview. The normal scene leaves localScenario blank. This is native LEAF execution, not a replacement test harness or a claim that the editor MCP connection was repaired.
+
+### Latest successful runs (actual native log timestamps, local PKT)
+
+| Criterion | Latest observed pass | Native duration |
+| --- | --- | --- |
+| DC-1 Initial shade | 14:14:54 | 0.446 s |
+| DC-2 Move and recover | 14:22:12 | 10.089 s |
+| DC-3 Solstice and solar hours | 14:16:50 | 4.202 s |
+| DC-4 Tilt travel | 14:22:30 | 7.370 s |
+| DC-5 One-hand IK reach | 14:29:10 | 43.661 s |
+| DC-6 Return arrow | 14:17:47 | 0.356 s |
+| DC-7 Global presets | 14:21:24 | 7.324 s |
+
+All seven have actual native PASS records across iterative builds. Earlier failures were preserved. DC-2 needed more short drags to enter the fully clear 11-sample area on this laptop. DC-4 needed enough slow slider travel to cross target. DC-5 required walking toward the module, crouching in direct reach with a right-hand-appropriate approach, and doing console interactions before walking away. No IK reach extension, fallback pass, or direct product-state setter was used. See [full native log](evidence/native-leaf-full-2027-01-01.txt).
+
+27 local assertions passed after the calibration/timing additions. Native TypeScript compilation succeeded. Two audio cues logged actual AudioComponent.isPlaying() activity. Audible output, physical GPS fix, heading accuracy, optical performance, and tracking on glasses remain unverified. A physical adapter uses documented RawLocationModule, GeoLocation.createLocationService(), Navigation accuracy, getCurrentPosition(), onNorthAlignedOrientationUpdate and getNorthAlignedHeading. It runs only on physical Spectacles, accepts finite fixes within 500 m of reported accuracy, rejects unknown location sources and unreliable headings, and does not persist or log location. Manual site and north remain usable. It does not scan rooftops. Reference: https://developers.snap.com/spectacles/about-spectacles-features/apis/location.
+
+Native update timing windows measured roughly 8.3 to 16.5 updates/s before the new cell-mask and ring mesh reuse optimization, with startup slowdowns. These are script update metrics, not measured display refresh. No 60 FPS claim. The direct-beam geometry proxy continues to model known obstacle intersections and conservative group risk rather than actual electrical output. A certified or weather-dependent annual kWh estimate needs measured or modeled hourly irradiance, module/inverter specifications, temperature, losses and a site survey, as reflected in PVWatts: https://developer.nrel.gov/docs/solar/pvwatts/v8/. No invented weather or system output was added.
+
+
+## January 1, 2027: final regression and recorded demonstration
+
+All seven registered scenarios passed consecutively on the final source, each in a fresh actual Interactive Preview session, through the packaged LEAF DefaultScenarioManager. The saved scene has an empty localScenario, so ordinary play does not run tests.
+
+| Scenario | Native PASS time (PKT) | Duration |
+| --- | --- | --- |
+| DC-1 | 14:34:43.408 | 0.121 s |
+| DC-2 | 14:35:02.578 | 9.596 s |
+| DC-3 | 14:35:17.069 | 4.200 s |
+| DC-4 | 14:35:33.799 | 7.705 s |
+| DC-5 | 14:36:29.230 | 43.389 s |
+| DC-6 | 14:36:38.867 | 0.397 s |
+| DC-7 | 14:36:56.839 | 7.400 s |
+
+[Exact native manager records](evidence/leaf-final-regression-2027-01-01.txt). Final npm test: 4 files, 27/27 tests passed, exit 0. See [final Vitest output](evidence/vitest-final-2027-01-01.txt).
+
+Recorded the actual native DEMO scenario (96.718 s native PASS), including tested drag recovery, solstice changes, tilt and Sydney hemisphere calibration. The actual preview recording is 110 seconds, H.264; captioned and narrated final export is 1920x1080, 12 FPS video, AAC audio, 110.000 s. The camera is simulated but the interactions and footage are from the real Lens Studio runtime. The pictured winter placement changed from 7/11 sampled times blocked to 0/11, with modeled direct-beam score rising from 43% to 75%. These are geometric screening values for the stand-in roof, not kWh or an installation prescription. Gallery and thumbnail are genuine captured preview frames. Narration is offline synthesized; the recording does not independently verify audible hardware chimes.
+
+During ordinary preview after the regression, update windows recorded 15.24 and 15.03 updates/s; startup windows were lower. 60 FPS remains unverified and not achieved by this laptop measurement. Physical device location/heading and speaker audibility remain untested. The editor-side LEAF plugin and MCP discovery incompatibilities remain, but the actual packaged native scenarios executed successfully without altering the permission manifest. No final Devpost submission or Lens publication has been made.
